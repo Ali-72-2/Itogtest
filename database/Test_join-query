@@ -1,0 +1,8 @@
+-- database: ./book.db
+
+SELECT * FROM books
+ORDER BY `name` ASC;
+SELECT books.name, books.autor, book_details.genre, books.book_id
+FROM books
+INNER JOIN book_details
+ON books.book_id = book_details.book_id;
